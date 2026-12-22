@@ -40,6 +40,6 @@ export const team = [
     photo: "/assets/team/aldo-joseph.webp",
     role: "Research Associate",
     linkedin: "https://www.linkedin.com/in/aldopham/",
-    bio: "Aldo is an economics researcher with a background in applied economics and entrepreneurship. He will join Cornell University's Collaboration for International Development Economics Research (CIDER) as a predoctoral fellow. He is completing an M.S. in Economics at Tufts University and has also studied at The Fletcher School.",
+    bio: "Aldo supports research at W74, bringing a background in applied economics and entrepreneurship. He is completing an M.S. in Economics at Tufts University.",
   },
 ];
