@@ -35,4 +35,11 @@ export const team = [
     linkedin: "https://www.linkedin.com/in/vinh-do-uconn/",
     bio: "Vinh is the founding member of our Sales team. He has 5+ years of experience in sales and engineering and graduated from the University of Connecticut with a B.S. in Chemical Engineering.",
   },
+  {
+    name: "Aldo Joseph",
+    photo: "/assets/team/aldo-joseph.webp",
+    role: "Research Associate",
+    linkedin: "https://www.linkedin.com/in/aldopham/",
+    bio: "Aldo supports research at W74, bringing a background in applied economics and entrepreneurship. He is completing an M.S. in Economics at Tufts University.",
+  },
 ];
